@@ -1,0 +1,16 @@
+{
+  "timestamp": "2025-11-13 21:57:30",
+  "input_dir": "E:\\chicken_project\\workspace\\..\\sparse\\0",
+  "center": [
+    0.030969728986756345,
+    -0.36864710814515256,
+    -0.1485959599222015
+  ],
+  "camera_radius_mean": 3.771457571200128,
+  "camera_radius_std": 0.5555975120147307,
+  "cv": 0.14731638936028973,
+  "suggested_radius_scale": 0.7,
+  "suggested_filter_radius": 2.6400202998400895,
+  "suggestion_reason": "相机分布均匀，使用标准过滤半径",
+  "n_cameras": 212
+}

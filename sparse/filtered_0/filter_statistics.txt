@@ -1,0 +1,35 @@
+Point Cloud Filtering Statistics
+============================================================
+Date: 2025-11-13 22:05:03
+
+Input directory:  ..\sparse\0
+Output directory: ..\sparse\filtered_0
+
+Camera analysis:
+  Total cameras: 212
+  Center position (median):
+    X: 0.030970
+    Y: -0.368647
+    Z: -0.148596
+  Camera radius (mean): 3.771458
+  Filter radius: 3.394312 (90.0% scale)
+
+Point cloud filtering:
+  Original points: 42,179
+  Filtered points: 32,499
+  Removed points:  9,680 (22.9%)
+
+  Removed by radius:      9,680
+
+Filter criteria:
+  Distance from center: < 3.394312
+
+Files copied:
+  - cameras.txt
+  - images.txt
+  - frames.txt
+  - rigs.txt
+  - project.ini
+
+Files processed:
+  - points3D.txt (filtered)
